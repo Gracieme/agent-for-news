@@ -1,0 +1,58 @@
+{
+  "level": "N5",
+  "target": "～てください",
+  "scene": "朋友聚会时分享旅行回忆",
+  "sentence": "この写真を見てください。",
+  "kana": "このしゃしんをみてください。",
+  "tokens": [
+    {
+      "text": "この",
+      "reading": ""
+    },
+    {
+      "text": "写真",
+      "reading": "しゃしん"
+    },
+    {
+      "text": "を",
+      "reading": ""
+    },
+    {
+      "text": "見",
+      "reading": "み"
+    },
+    {
+      "text": "てください。",
+      "reading": ""
+    }
+  ],
+  "translation": "请看一下这张照片。",
+  "structure": "「この写真」（指示连体词+名词，作宾语） + 「を」（宾格助词） + 「見てください」（谓语动词请求式）。句中省略了面对面交谈时的听话人（主语「あなた」）。",
+  "grammar": "助词「を」用于提示他动词宾语，说明动作「見る」作用的对象是「この写真（这张照片）」。重点句型「～てください」接在动词て形后，表示礼貌地请求、指示或劝诱对方做某事，相当于中文的“请……”。动词变形过程：原形「見る」（二类动词/一段动词）去词尾「る」变て形「見て」，后接「ください」构成「見てください」。",
+  "vocabulary": [
+    {
+      "word": "この",
+      "reading": "この",
+      "meaning": "这个（连体词）"
+    },
+    {
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "照片（名词）"
+    },
+    {
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "看、观看（二类动词）"
+    }
+  ],
+  "practice": "请结合本课句型翻译：“请喝这杯水。”",
+  "practice_answer": "この水を飲んでください。（このみずをのんでください。/ 请喝这杯水。）",
+  "date": "2026-11-30",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "771d762860d7"
+}
