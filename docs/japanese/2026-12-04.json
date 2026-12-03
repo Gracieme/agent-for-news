@@ -1,0 +1,83 @@
+{
+  "level": "N5",
+  "target": "～があります",
+  "scene": "寻找学习用品时，向对方说明书桌上放着的东西",
+  "sentence": "机の上に日本語の辞書があります。",
+  "kana": "つくえのうえににほんごのじしょがあります。",
+  "tokens": [
+    {
+      "text": "机",
+      "reading": "つくえ"
+    },
+    {
+      "text": "の",
+      "reading": ""
+    },
+    {
+      "text": "上",
+      "reading": "うえ"
+    },
+    {
+      "text": "に",
+      "reading": ""
+    },
+    {
+      "text": "日本語",
+      "reading": "にほんご"
+    },
+    {
+      "text": "の",
+      "reading": ""
+    },
+    {
+      "text": "辞書",
+      "reading": "じしょ"
+    },
+    {
+      "text": "が",
+      "reading": ""
+    },
+    {
+      "text": "あります",
+      "reading": ""
+    },
+    {
+      "text": "。",
+      "reading": ""
+    }
+  ],
+  "translation": "桌子上有日语词典。",
+  "structure": "“机の上に”（场所状语，表示存在的地点）+ “日本語の辞書が”（主语，表示存在的物品）+ “あります”（谓语，表示存在）。",
+  "grammar": "本句使用了表示无生命物体存在的经典句型「场所＋に＋事物＋があります」（在某处有某物）。格助词「の」连接名词，第一处「机の上」表示相对方位（桌子的上方），第二处「日本語の辞書」表示属性（日语词典）。格助词「に」接在场所名词后，提示事物存在的具体位置。格助词「が」用于提示存在的主体。句末谓语「あります」是五段动词「ある」的连用形「あり」后续礼貌助动词「ます」构成的敬体形式，用于指非生命物体或植物的存在。",
+  "vocabulary": [
+    {
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "桌子、书桌（名词）"
+    },
+    {
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "上面、上方（名词）"
+    },
+    {
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "日语（名词）"
+    },
+    {
+      "word": "辞書",
+      "reading": "じしょ",
+      "meaning": "词典、字典（名词）"
+    }
+  ],
+  "practice": "请结合本课重点句型翻译：“公园里有长椅。”",
+  "practice_answer": "公園にベンチがあります。（こうえんにべんちがあります / 公园里有长椅。）",
+  "date": "2026-12-04",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "46f3404ae4ef"
+}
