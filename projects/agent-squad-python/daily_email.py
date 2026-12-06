@@ -797,15 +797,51 @@ def gen_dialogue_audio(english_text: str, date_key: str) -> Path:
     audio_dir = DATA_DIR.parent / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
     audio_path = audio_dir / f"{date_key}-dialogue.wav"
-    with wave.open(str(audio_path), "wb") as wav_file:
-        wav_file.setnchannels(1)
-        wav_file.setsampwidth(2)
-        wav_file.setframerate(24000)
-        wav_file.writeframes(audio_data)
+    # Publish only a complete WAV, never a partially written audio file.
+    temp_path = audio_path.with_suffix(".wav.tmp")
+    try:
+        with wave.open(str(temp_path), "wb") as wav_file:
+            wav_file.setnchannels(1)
+            wav_file.setsampwidth(2)
+            wav_file.setframerate(24000)
+            wav_file.writeframes(audio_data)
+        temp_path.replace(audio_path)
+    finally:
+        temp_path.unlink(missing_ok=True)
     return audio_path
 
 
-def dialogue_audio_html(date_key: str) -> str:
+def gen_optional_dialogue_audio(english_text: str, date_key: str) -> Optional[Path]:
+    """Retry transient TTS failures, then continue the edition without audio."""
+    for attempt in range(3):
+        try:
+            return gen_dialogue_audio(english_text, date_key)
+        except errors.APIError as exc:
+            status = getattr(exc, "code", None)
+            transient = isinstance(status, int) and (status == 408 or 500 <= status < 600)
+            if transient and attempt < 2:
+                delay = 15 * (attempt + 1)
+                log.warning("Gemini TTS HTTP %s; retrying in %ds (%d/3)", status, delay, attempt + 1)
+                time.sleep(delay)
+                continue
+            log.warning("Gemini TTS unavailable (HTTP %s); publishing text-only.", status)
+            break
+        except Exception as exc:
+            # Audio is an optional enhancement; malformed or missing audio must not
+            # suppress the research, news, mentor and text dialogue sections.
+            log.warning("Gemini TTS unavailable (%s); publishing text-only.", type(exc).__name__)
+            break
+    _github_actions_warning("今日对话音频生成失败；文字、科研、导师带读和新闻将继续发布。")
+    return None
+
+
+def dialogue_audio_html(date_key: str, available: bool = True) -> str:
+    if not available:
+        return (
+            '<div style="background:#eef5ff;border:1px solid #c7dcff;border-radius:10px;'
+            'padding:14px 16px;margin:0 0 18px;color:#566;font-size:13px">'
+            '🎧 今日音频暂不可用，以下为完整文字对话。</div>'
+        )
     base_url = os.environ.get("SITE_BASE_URL", "https://gracieme.github.io/agent-for-news").rstrip("/")
     audio_url = f"{base_url}/audio/{date_key}-dialogue.wav"
     return (
@@ -3269,8 +3305,9 @@ def main():
 
     date_key = now.strftime("%Y-%m-%d")
     log.info("🎧 生成一男一女双人对话音频...")
-    dialogue_audio_path = gen_dialogue_audio(eng_text, date_key)
-    log.info("   完成 → %s", dialogue_audio_path)
+    dialogue_audio_path = gen_optional_dialogue_audio(eng_text, date_key)
+    if dialogue_audio_path is not None:
+        log.info("   完成 → %s", dialogue_audio_path)
 
     research_profile = _load_research_profile()
     log.info(
@@ -3298,7 +3335,7 @@ def main():
     log.info(f"   完成，{sum(len(g['items']) for g in news_groups)} 条新闻")
 
     log.info("🎨 转换为 HTML...")
-    eng_html  = dialogue_audio_html(date_key) + english_to_html(eng_text)
+    eng_html  = dialogue_audio_html(date_key, available=dialogue_audio_path is not None) + english_to_html(eng_text)
     res_html  = research_to_html(res_text)
     mentor_html = mentor_to_html(mentor_text)
     news_html = news_to_html(news_groups)
