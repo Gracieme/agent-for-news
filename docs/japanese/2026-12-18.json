@@ -1,0 +1,92 @@
+{
+  "level": "N5",
+  "target": "～たいです",
+  "scene": "和朋友闲聊假期的购物计划",
+  "sentence": "来週の休みに、新しい靴を買いたいです。",
+  "kana": "らいしゅうのやすみに、あたらしいくつをかいたいです。",
+  "tokens": [
+    {
+      "text": "来週",
+      "reading": "らいしゅう"
+    },
+    {
+      "text": "の",
+      "reading": ""
+    },
+    {
+      "text": "休み",
+      "reading": "やすみ"
+    },
+    {
+      "text": "に",
+      "reading": ""
+    },
+    {
+      "text": "、",
+      "reading": ""
+    },
+    {
+      "text": "新しい",
+      "reading": "あたらしい"
+    },
+    {
+      "text": "靴",
+      "reading": "くつ"
+    },
+    {
+      "text": "を",
+      "reading": ""
+    },
+    {
+      "text": "買いたい",
+      "reading": "かいたい"
+    },
+    {
+      "text": "です",
+      "reading": ""
+    },
+    {
+      "text": "。",
+      "reading": ""
+    }
+  ],
+  "translation": "下周休息日，我想买新鞋子。",
+  "structure": "［时间状语：来週の休みに］＋［修饰语：新しい］＋［宾语：靴を］＋［谓语：買いたいです］（主语“私/我”省略）",
+  "grammar": "助词「の」连接名词「来週」与「休み」，表示所属；助词「に」接在具体时间后，提示动作发生的时间点；助词「を」提示动作的对象「靴」。重点句型「～たいです」表示说话人自己的愿望，意为“想做……”，通常用于第一人称。接续规则为动词ます形去掉「ます」加「たいです」。本句动词变形过程：一类动词「買う（かう）」→ ます形「買います」→ 去掉「ます」加上「たいです」→ 得到「買いたいです」。",
+  "vocabulary": [
+    {
+      "word": "来週",
+      "reading": "らいしゅう",
+      "meaning": "下周（名词）"
+    },
+    {
+      "word": "休み",
+      "reading": "やすみ",
+      "meaning": "休息、假期（名词）"
+    },
+    {
+      "word": "新しい",
+      "reading": "あたらしい",
+      "meaning": "新的（い形容词）"
+    },
+    {
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "鞋子（名词）"
+    },
+    {
+      "word": "買う",
+      "reading": "かう",
+      "meaning": "买（一类动词/他动词）"
+    }
+  ],
+  "practice": "请用「～たいです」翻译：今天想看新电影。",
+  "practice_answer": "今日は新しい映画を見たいです。（きょうはあたらしいえいがをみたいです / 今天想看新电影。）",
+  "date": "2026-12-18",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "b4a4c4747acd"
+}
