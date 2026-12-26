@@ -1,0 +1,100 @@
+{
+  "level": "N5",
+  "target": "～から～まで",
+  "scene": "在日常生活中确认或告知店铺的营业时间",
+  "sentence": "このスーパーは朝八時から夜十時までです。",
+  "kana": "このスーパーはあさはちじからよるじゅうじまでです。",
+  "tokens": [
+    {
+      "text": "この",
+      "reading": ""
+    },
+    {
+      "text": "スーパー",
+      "reading": ""
+    },
+    {
+      "text": "は",
+      "reading": ""
+    },
+    {
+      "text": "朝",
+      "reading": "あさ"
+    },
+    {
+      "text": "八",
+      "reading": "はち"
+    },
+    {
+      "text": "時",
+      "reading": "じ"
+    },
+    {
+      "text": "から",
+      "reading": ""
+    },
+    {
+      "text": "夜",
+      "reading": "よる"
+    },
+    {
+      "text": "十",
+      "reading": "じゅう"
+    },
+    {
+      "text": "時",
+      "reading": "じ"
+    },
+    {
+      "text": "まで",
+      "reading": ""
+    },
+    {
+      "text": "です",
+      "reading": ""
+    },
+    {
+      "text": "。",
+      "reading": ""
+    }
+  ],
+  "translation": "这家超市是从早上八点营业到晚上十点。",
+  "structure": "「このスーパーは」（主题主语）+「朝八時から」（时间起点状语）+「夜十時まで」（时间终点状语）+「です」（判断谓语，口语中替代动词表示营业）。",
+  "grammar": "「は」是提示助词，提示全句的主题“这家超市”。「から」是格助词，接在时间名词后表示起点，意为“从……”；「まで」是副助词，接在时间名词后表示终点，意为“到……”。重点句型「～から～まで」成对使用，表示时间或空间的起止范围。本句在「～まで」后直接省略动词并接断定助动词「です」，是日语初级口语中用于说明营业时间、开馆时间等非常自然且高频的表达方式。",
+  "vocabulary": [
+    {
+      "word": "スーパー",
+      "reading": "スーパー",
+      "meaning": "超市（名）"
+    },
+    {
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "早上（名）"
+    },
+    {
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "晚上、夜晚（名）"
+    },
+    {
+      "word": "八時",
+      "reading": "はちじ",
+      "meaning": "八点（名）"
+    },
+    {
+      "word": "十時",
+      "reading": "じゅうじ",
+      "meaning": "十点（名）"
+    }
+  ],
+  "practice": "请用「～から～まで」翻译句子：银行是从上午九点到下午三点。",
+  "practice_answer": "銀行は午前九時から午後三時までです。（ぎんこうはごぜんくじからごごさんじまでです。/ 银行是从上午九点到下午三点。）",
+  "date": "2026-12-26",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "a8f6325cdfa7"
+}
