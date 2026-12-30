@@ -1,0 +1,70 @@
+{
+  "level": "N5",
+  "target": "～が好きです",
+  "scene": "朋友闲聊文化爱好",
+  "sentence": "私は日本の漫画が好きです。",
+  "kana": "わたしはにほんのまんががすきです。",
+  "tokens": [
+    {
+      "text": "私",
+      "reading": "わたし"
+    },
+    {
+      "text": "は",
+      "reading": ""
+    },
+    {
+      "text": "日本",
+      "reading": "にほん"
+    },
+    {
+      "text": "の",
+      "reading": ""
+    },
+    {
+      "text": "漫画",
+      "reading": "まんが"
+    },
+    {
+      "text": "が",
+      "reading": ""
+    },
+    {
+      "text": "好きです",
+      "reading": "すきです"
+    },
+    {
+      "text": "。",
+      "reading": ""
+    }
+  ],
+  "translation": "我喜欢日本漫画。",
+  "structure": "「私は」（主题/大主语）+「日本の漫画が」（喜好的对象语，其中「日本の」作定语修饰「漫画」）+「好きです」（谓语，表示喜好的敬体形式）。",
+  "grammar": "本句用于表达个人的喜好。助词「は」提示全句主题“我”；助词「の」连接名词「日本」与「漫画」，表示修饰关系，意为“日本的漫画”；助词「が」用于指示喜好、能力、愿望等心理感受的对象，在这里引出喜欢的具体内容。「好きです」由二类形容词（形容动词）「好きだ」变形而来，变形过程为：词干「好き」＋敬体判断助动词「です」→「好きです」，句型「～が好きです」意为“喜欢……”。",
+  "vocabulary": [
+    {
+      "word": "日本",
+      "reading": "にほん",
+      "meaning": "日本（名词）"
+    },
+    {
+      "word": "漫画",
+      "reading": "まんが",
+      "meaning": "漫画（名词）"
+    },
+    {
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "喜欢的、喜好（二类形容词/形容动词）"
+    }
+  ],
+  "practice": "请用今天学的句型翻译造句：我喜欢热咖啡。（提示：热的＝熱い，咖啡＝コーヒー）",
+  "practice_answer": "私は熱いコーヒーが好きです。（わたしはあついこーひーがすきです。／我喜欢热咖啡。）",
+  "date": "2026-12-30",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "af1d5cb156ce"
+}
