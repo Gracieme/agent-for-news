@@ -1,0 +1,101 @@
+{
+  "level": "N5",
+  "target": "～に行きます",
+  "scene": "向家人或朋友说明明天的出行安排",
+  "sentence": "明日の朝、駅へ友達を迎えに行きます。",
+  "kana": "あしたのあさ、えきへともだちをむかえにいきます。",
+  "tokens": [
+    {
+      "text": "明日",
+      "reading": "あした"
+    },
+    {
+      "text": "の",
+      "reading": ""
+    },
+    {
+      "text": "朝",
+      "reading": "あさ"
+    },
+    {
+      "text": "、",
+      "reading": ""
+    },
+    {
+      "text": "駅",
+      "reading": "えき"
+    },
+    {
+      "text": "へ",
+      "reading": ""
+    },
+    {
+      "text": "友達",
+      "reading": "ともだち"
+    },
+    {
+      "text": "を",
+      "reading": ""
+    },
+    {
+      "text": "迎",
+      "reading": "むか"
+    },
+    {
+      "text": "えに",
+      "reading": ""
+    },
+    {
+      "text": "行",
+      "reading": "い"
+    },
+    {
+      "text": "きます。",
+      "reading": ""
+    }
+  ],
+  "translation": "明天早上，我要去车站接朋友。",
+  "structure": "明日の朝（时间状语）+ 、 + 駅へ（方向状语/补语）+ 友達を（宾语）+ 迎えに行きます（谓语，表示移动目的）。全句省略了第一人称主语「私は」。",
+  "grammar": "助词「の」连接时间名词「明日」与「朝」，表示限定；「へ」附在处所「駅」后，提示移动的方向与目的地；「を」附在人物名词「友達」后，指示后项动作涉及的对象。重点句型「～に行きます」表示移动的目的，其接续方式为动词ます形去「ます」加「に行きます」。本句中二类（一段）动词「迎える」变形为「迎えます」，去掉「ます」后得到「迎え」，与「に行きます」结合构成「迎えに行きます」，表示“去接”。",
+  "vocabulary": [
+    {
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "明天（名词）"
+    },
+    {
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "早晨、早晨（名词）"
+    },
+    {
+      "word": "駅",
+      "reading": "えき",
+      "meaning": "车站（名词）"
+    },
+    {
+      "word": "友達",
+      "reading": "ともだち",
+      "meaning": "朋友（名词）"
+    },
+    {
+      "word": "迎える",
+      "reading": "むかえる",
+      "meaning": "迎接、接人（二类动词）"
+    },
+    {
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "去、前往（一类动词）"
+    }
+  ],
+  "practice": "今天下午，我要去超市买牛奶。",
+  "practice_answer": "今日の午後、スーパーへ牛乳を買いに行きます。（きょうのごご、すーぱーへぎゅうにゅうをかいにいきます。／今天下午，我要去超市买牛奶。）",
+  "date": "2027-01-01",
+  "text_model": "gemini-3.8-flash",
+  "tts_model": "chirp-3-hd",
+  "tts_provider": "google-cloud",
+  "tts_voice_id": "ja-JP-Chirp3-HD-Aoede",
+  "slow_method": "native speakingRate=0.75",
+  "audio_revision": "b7f947ca5f5f"
+}
